@@ -51,6 +51,7 @@ let songNames = [
   "christmastime is here",
   "the great pumpkin waltz",
   "tangerine"
+  "gracioso"
 ];
 //console.log(loadSound);
 
@@ -98,6 +99,7 @@ async function setup() {
     songs[0] =  await loadSound("test.mp3");
     songs[1] = await loadSound("great-pumpkin.mp3");
     songs[2] = await loadSound("tangerine.mp3"); //await loadSound("music/Herb Alpert & The Tijuana Brass - Tangerine.mp3");
+    songs[3] = await loadSound("gracioso.mp3");
 
 //    stroke("purple")
 
