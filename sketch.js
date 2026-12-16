@@ -50,7 +50,7 @@ let prevImg;
 let songNames = [
   "christmastime is here",
   "the great pumpkin waltz",
-  "tangerine"
+  "tangerine",
   "gracioso"
 ];
 //console.log(loadSound);
